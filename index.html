@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PlaySign Math!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+    <link rel="shortcut icon" href="favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    </head>
+<body>
+
+    <header>
+        <div class="score-board">⭐ Score: <span id="score">0</span></div>
+        <h1>✨ PlaySign Math ✨</h1>
+    </header>
+
+    <main>
+        <div class="question-box">
+            <span id="q-text">2 + 1</span>
+            <span>=</span>
+            <span class="question-mark">?</span>
+        </div>
+
+        <div class="tv-container">
+            <div class="antenna"></div>
+            <div class="video-frame">
+                <video id="webcam" autoplay playsinline></video>
+                <canvas id="canvas"></canvas>
+                <div id="feedback-overlay" class="hidden">🎉 GOOD JOB! 🎉</div>
+            </div>
+            <div class="tv-knobs">
+                <div class="knob"></div>
+                <div class="knob"></div>
+            </div>
+        </div>
+
+        <div class="status-bar">
+            <h2>I see <span id="number">0</span> fingers! 🖐️</h2>
+        </div>
+        <p class="note">
+  Note: This project is currently under development and may occasionally show incorrect answers.
+</p>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
